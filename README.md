@@ -98,6 +98,7 @@ As of today the netflix tool works only if the ```netflix.json``` file is presen
 In order to make it working you should first produce this file by running the application located in the ```./scraper``` folder. 
 
 
+
 # Missing features
 - [ ] Containerize it
 - [ ] Fully integrate the Netflix scraper
